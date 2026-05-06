@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marine AI Optimizer</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Three.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+</head>
+<body>
+
+<div class="container">
+    <h1>⚓ Marine AI Optimizer</h1>
+
+    <input type="number" id="speed" placeholder="Speed (knots)">
+    <input type="number" id="power" placeholder="Power (HP)">
+    <input type="number" id="rpm" placeholder="RPM">
+    <input type="number" id="diameter" placeholder="Diameter (m)">
+
+    <div class="modes">
+        <label><input type="radio" name="mode" value="Eco"> Eco</label>
+        <label><input type="radio" name="mode" value="Performance"> Performance</label>
+        <label><input type="radio" name="mode" value="Balanced" checked> Balanced</label>
+    </div>
+
+    <button onclick="predict()">Predict & Optimize</button>
+
+    <div id="result"></div>
+
+    <!-- 3D -->
+    <div id="propeller3d"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
